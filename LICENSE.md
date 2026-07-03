@@ -1,4 +1,4 @@
-# 
+# Exclusif LogSentinel script. Téléchargez et installez avec surveillance en temps réel et déploiement local — rapide, sécurisé et facile à utiliser.
 
 
 
